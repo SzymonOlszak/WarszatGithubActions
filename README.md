@@ -1,3 +1,5 @@
+[![CI](https://github.com/SzymonOlszak/WarszatGithubActions/actions/workflows/ci.yml/badge.svg)](https://github.com/SzymonOlszak/WarszatGithubActions/actions/workflows/ci.yml)
+
 # Warsztat: Ciągła Integracja (CI) z GitHub Actions
 
 Repozytorium startowe warsztatu. Aplikacja to mały **kalkulator średniej ważonej ocen**:
